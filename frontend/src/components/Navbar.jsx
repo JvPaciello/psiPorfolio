@@ -24,7 +24,7 @@ const Navbar = () => {
         <a href="#about" className="text-yellow-700 hover:text-yellow-800 font-bold">
           Sobre
         </a>
-        <a href="#contact" className="text-yellow-700 hover:text-yellow-800 font-bold'">
+        <a href="#contact" className="text-yellow-700 hover:text-yellow-800 font-bold">
           Entre em contato
         </a>
       </nav>
