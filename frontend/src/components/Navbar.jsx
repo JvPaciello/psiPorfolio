@@ -39,29 +39,29 @@ const Navbar = () => {
             onChange={handleNavToggle}
           />
 
-          <div className="rounded h-[3px] w-full bg-white duration-300 peer-checked:rotate-45 peer-checked:translate-y-[9px] origin-center" />
-          <div className="rounded h-[3px] w-full bg-white duration-300 peer-checked:opacity-0" />
-          <div className="rounded h-[3px] w-full bg-white duration-300 peer-checked:-rotate-45 peer-checked:-translate-y-[9x] origin-center" />
+          <div className="rounded h-[3px] w-full bg-yellow-700 duration-300 peer-checked:rotate-45 peer-checked:translate-y-[9px] origin-center" />
+          <div className="rounded h-[3px] w-full bg-yellow-700 duration-300 peer-checked:opacity-0" />
+          <div className="rounded h-[3px] w-full bg-yellow-700 duration-300 peer-checked:-rotate-45 peer-checked:-translate-y-[9x] origin-center" />
         </label>
       </div>
 
       {isNavOpen && (
-        <div className="absolute top-16 left-0 w-full bg-black/50 shadow-md py-5 px-6 flex flex-col gap-4 lg:hidden z-20">
+        <div className="absolute top-16 left-0 w-full bg-black/30 shadow-md py-5 px-6 flex flex-col gap-4 lg:hidden z-20">
           <a
             href="#home"
-            className="text-gray-100 hover:text-teal-700 transition"
+            className="text-yellow-700 font-bold hover:text-teal-700 transition"
           >
             Início
           </a>
           <a
             href="#about"
-            className="text-gray-100 hover:text-teal-700 transition"
+            className="text-yellow-700 font-bold hover:text-teal-700 transition"
           >
             Sobre
           </a>
           <a
             href="#projects"
-            className="text-gray-100 hover:text-teal-700 transition"
+            className="text-yellow-700 font-bold hover:text-teal-700 transition"
           >
             Entre em contato
           </a>

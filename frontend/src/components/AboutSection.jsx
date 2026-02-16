@@ -1,6 +1,6 @@
 const AboutSection = () => {
   return (
-    <div className="min-h-screen bg-orange-50 flex flex-col items-left justify-center overflow-hidden text-left pt-24 pb-12 p-10">
+    <div className="min-h-screen bg-orange-50 flex flex-col items-left justify-center overflow-hidden text-left pt-24 pb-12 p-8" id="about">
       <div className="container mx-auto flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-44  w-full">
 
         <div className="w-100 md:w-2/3 lg:w-1/3 flex justify-center lg:justify-start">
