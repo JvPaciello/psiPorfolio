@@ -44,9 +44,7 @@ const HeroSection = () => {
           className="text-4xl sm:text-5xl md:text-6xl lg:text-7x1 font-extrabold text-yellow-700 mt-1 leading-tight">
             Psicóloga
           </motion.h2>
-          <p className="text-gray-600 text-base sm:text-lg md:text-xl mt-2 sm:mt-3">
-            Terapia focada na emoção - Tfe
-          </p>
+
 
           <motion.div
           initial={{opacity:0, x:60, y:60}}
