@@ -14,15 +14,16 @@ const AboutSection = () => {
       id="about"
     >
       <div className="container mx-auto flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-44  w-full">
-        <div className="w-100 md:w-2/3 lg:w-1/3 flex justify-center lg:justify-start">
+        <div className="w-80 md:w-2/3 lg:w-1/3 flex justify-center lg:justify-start">
           <motion.img
+            className="rounded-xl"
             initial={{ opacity: 0, scale: 0 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{
               duration: 0.4,
               scale: { type: "spring", visualDuration: 0.4, bounce: 0.5 },
             }}
-            src="../../public/assets/aboutpalestra.png"
+            src="../../public/assets/monicaimg.jpg"
             alt=""
           />
         </div>
