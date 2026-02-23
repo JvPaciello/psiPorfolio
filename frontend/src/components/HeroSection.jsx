@@ -52,8 +52,11 @@ const HeroSection = () => {
           transition={transition}
           className="mt-6 sm:mt-8 flex flex-col sm:flex-row sm:justify-center lg:justify-start items-center gap-3 sm:gap-4"
           >
-              <a href="https://wa.me/22974037876?text=Olá,%20gostaria%20de%20agendar%20uma%20consulta!" target="_blank" className="bg-yellow-500 text-black font-bold py-2.5 px-6 sm:py-3 sm:px-8 rounded-md hover:bg-yellow-600 transition-all duration-300 w-60 sm:w-auto text-xs sm:text-sm md:text-base cursor-pointer">
+              <a href="https://wa.me/22974037876?text=Olá,%20gostaria%20de%20agendar%20uma%20consulta!" target="_blank" className="bg-yellow-500 text-black font-bold py-2.5 px-6 sm:py-3 sm:px-8 rounded-md hover:bg-yellow-600 hover:text-white transition-all duration-300 w-60 sm:w-auto text-xs sm:text-sm md:text-base cursor-pointer">
                 Agendar consulta!
+              </a>
+              <a href="#about" className="bg-yellow-500 text-black font-bold py-2.5 px-6 sm:py-3 sm:px-8 rounded-md hover:bg-yellow-600 hover:text-white transition-all duration-300 w-60 sm:w-auto text-xs sm:text-sm md:text-base cursor-pointer">
+                Saiba mais!
               </a>
           </motion.div>
           
