@@ -14,7 +14,7 @@ const HeroSection = () => {
       id="home"
       className="min-h-screen bg-orange-50 flex flex-col items-left justify-center overflow-hidden text-left p-10 pt-0 pb-12"
     >
-      <div className="container mx-auto flex flex-col lg:flex-row-reverse items-center gap-8 lg:gap-12 w-full">
+      <div className="container mx-auto flex flex-col lg:flex-row-reverse items-center gap-8 w-full">
         <motion.div
         initial={{opacity:0, scale:0}}
         whileInView={{opacity:1, scale:1}}
@@ -22,9 +22,9 @@ const HeroSection = () => {
           duration: 0.4,
           scale:{type:"spring", visualDuration:0.4, bounce:0.3}
         }}
-        className="w-100 md:w-2/3 lg:w-1/3 flex justify-center lg:justify-end"
+        className="w-100 md:w-2/3 lg:w-2/3 flex justify-center lg:justify-end transform scale-x-[-1]"
         >
-          <img src="../../public/assets/palestra.png" alt="" />
+          <img src="../../public/assets/palestra2.png" alt="" className="rounded-full"/>
         </motion.div>
         <div className="w-full lg:w-1/2 text-center lg:text-left order-2 lg:order-1 lg:mt-0 text-blue-700">
           <p className="text-gray-600 text-sm sm:text-base md:text-lg">

@@ -9,22 +9,36 @@ const Navbar = () => {
 
   return (
     <header className="flex items-center justify-between p-5 bg-orange-50 fixed top-0 left-0 right-0 z-50">
-      <a href="#">
-        {""}
-        <h1 className="font-bold text-2xl text-yellow-800">
-          Monica Gouveia{" "}
-          <span className="text-yellow-500 ml-1 text-xs">psicóloga</span>
-        </h1>
-      </a>
+      <div className="flex flex-row">
+        <a href="#" className="flex items-center gap-2">
+          {""}
+          <img
+            src="../../public/assets/palestra.png"
+            className="ml-1 w-5 rounded-full"
+          />
+          <h1 className="font-bold text-2xl text-yellow-800">
+            Monica Gouveia{" "}
+          </h1>
+        </a>
+      </div>
 
       <nav className="hidden lg:flex gap-8">
-        <a href="#home" className="text-yellow-700 hover:text-yellow-800 font-bold">
+        <a
+          href="#home"
+          className="text-yellow-700 hover:text-yellow-800 font-bold"
+        >
           Início
         </a>
-        <a href="#about" className="text-yellow-700 hover:text-yellow-800 font-bold">
+        <a
+          href="#about"
+          className="text-yellow-700 hover:text-yellow-800 font-bold"
+        >
           Sobre
         </a>
-        <a href="#contact" className="text-yellow-700 hover:text-yellow-800 font-bold">
+        <a
+          href="#contact"
+          className="text-yellow-700 hover:text-yellow-800 font-bold"
+        >
           Entre em contato
         </a>
       </nav>
